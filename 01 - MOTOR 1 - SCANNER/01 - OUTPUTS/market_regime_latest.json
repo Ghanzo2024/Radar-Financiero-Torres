@@ -1,36 +1,36 @@
 {
-  "regime": "ADVERSO",
-  "market_regime_score": 30.75,
-  "index_score": 0.0,
-  "vix": 23.809999465942383,
+  "regime": "FR\u00c1GIL",
+  "market_regime_score": 41.75,
+  "index_score": 20.0,
+  "vix": 21.290000915527344,
   "details": {
     "SPY": {
-      "close": 728.3200073242188,
+      "close": 732.9199829101562,
       "above_sma50": false,
-      "above_sma200": false
+      "above_sma200": true
     },
     "QQQ": {
-      "close": 650.989990234375,
+      "close": 658.1500244140625,
       "above_sma50": false,
       "above_sma200": false
     },
     "IWM": {
-      "close": 273.7900085449219,
+      "close": 273.6000061035156,
       "above_sma50": false,
       "above_sma200": false
     },
     "^VIX": {
-      "close": 23.809999465942383,
+      "close": 21.290000915527344,
       "quality": "OK"
     },
     "^TNX": {
-      "close": 4.935999870300293,
+      "close": 4.922999858856201,
       "quality": "OK"
     },
     "DX-Y.NYB": {
-      "close": 104.01399993896484,
+      "close": 104.18800354003906,
       "quality": "OK"
     }
   },
-  "retrieved_at_utc": "2026-11-28T03:26:31.433843+00:00"
+  "retrieved_at_utc": "2026-12-01T10:05:03.657407+00:00"
 }
