@@ -2,35 +2,30 @@
   "regime": "ADVERSO",
   "market_regime_score": 25.75,
   "index_score": 0.0,
-  "vix": 25.1200008392334,
+  "vix": 24.280000686645508,
   "details": {
     "SPY": {
-      "close": 695.1400146484375,
-      "above_sma50": false,
-      "above_sma200": false
-    },
-    "QQQ": {
-      "close": 632.2144775390625,
+      "close": NaN,
       "above_sma50": false,
       "above_sma200": false
     },
     "IWM": {
-      "close": 258.5799865722656,
+      "close": NaN,
       "above_sma50": false,
       "above_sma200": false
     },
     "^VIX": {
-      "close": 25.1200008392334,
+      "close": 24.280000686645508,
       "quality": "OK"
     },
     "^TNX": {
-      "close": 4.855000019073486,
+      "close": 4.859000205993652,
       "quality": "OK"
     },
     "DX-Y.NYB": {
-      "close": 105.94100189208984,
+      "close": 106.26899719238281,
       "quality": "OK"
     }
   },
-  "retrieved_at_utc": "2026-12-15T15:34:18.413124+00:00"
+  "retrieved_at_utc": "2026-12-16T09:34:31.699316+00:00"
 }
