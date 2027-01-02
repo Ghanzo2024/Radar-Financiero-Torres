@@ -5,17 +5,17 @@
   "vix": 17.690000534057617,
   "details": {
     "SPY": {
-      "close": NaN,
+      "close": 723.4099731445312,
       "above_sma50": false,
       "above_sma200": false
     },
     "QQQ": {
-      "close": NaN,
+      "close": 662.52001953125,
       "above_sma50": false,
       "above_sma200": false
     },
     "IWM": {
-      "close": NaN,
+      "close": 259.94000244140625,
       "above_sma50": false,
       "above_sma200": false
     },
@@ -28,9 +28,9 @@
       "quality": "OK"
     },
     "DX-Y.NYB": {
-      "close": 107.4469985961914,
+      "close": 107.44000244140625,
       "quality": "OK"
     }
   },
-  "retrieved_at_utc": "2027-01-01T01:59:14.948609+00:00"
+  "retrieved_at_utc": "2027-01-02T02:07:38.555823+00:00"
 }
